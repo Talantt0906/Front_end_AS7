@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Part 3: DOM Manipulation</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="part3.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        hr { margin: 20px 0; }
+        ul { padding-left: 20px; }
+        input { margin: 5px 0; }
+        button { margin-right: 10px; margin-bottom: 10px; }
+        #display { margin-top: 10px; font-weight: bold; }
+        img { width: 150px; display: block; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Part 3: DOM Manipulation with jQuery</h1>
+
+    
+    <section id="task5">
+        <h2>Task 5: Add & Remove Elements</h2>
+        <ul id="itemList">
+            <li>Item 1</li>
+            <li>Item 2</li>
+        </ul>
+        <button id="addItemBtn">Add Item</button>
+        <button id="removeItemBtn">Remove Item</button>
+    </section>
+    <hr>
+
+    
+    <section id="task6">
+        <h2>Task 6: Modifying Attributes</h2>
+        <img id="myImage" src="1.jpeg" alt="Example Image">
+        <button id="changeImgBtn">Change Image</button>
+        <br>
+        <a id="myLink" href="https://www.pinterest.com/" target="_blank">Go to Example</a>
+        <button id="changeLinkBtn">Change Link</button>
+    </section>
+    <hr>
+
+    
+    <section id="task7">
+        <h2>Task 7: Form Interaction</h2>
+        <form id="myForm">
+            <label>Name: <input type="text" id="nameInput"></label><br>
+            <label>Email: <input type="email" id="emailInput"></label>
+        </form>
+        <div id="display">
+            <p>Name: <span id="displayName"></span></p>
+            <p>Email: <span id="displayEmail"></span></p>
+        </div>
+    </section>
+    <hr>
+
+</body>
+</html>
